@@ -11,7 +11,7 @@ export default function PrivacyNotice() {
   function choose(accepted: boolean) {
     localStorage.setItem(key, accepted ? 'accepted' : 'rejected')
     if (accepted) startAnalytics()
-    else if (window.confirm('Para aplicar la elección, se volverá a cargar la página.')) window.location.reload()
+    else window.location.reload()
     setOpen(false)
   }
   return <>
