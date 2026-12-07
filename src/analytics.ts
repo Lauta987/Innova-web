@@ -14,7 +14,10 @@ export function record(name: string, params: Record<string, string> = {}) {
   w.gtag?.('event', name, params)
   w.clarity?.('event', name)
 }
+let started = false
 export function startAnalytics() {
+  if (started) return
+  started = true
   if (import.meta.env.DEV) return
   if (/^G-[A-Z0-9]+$/.test(ga)) {
     w.dataLayer ??= []
