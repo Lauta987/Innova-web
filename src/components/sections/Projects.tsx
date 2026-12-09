@@ -9,7 +9,7 @@ const projects = [
     id: "la-esquina",
     name: "LA ESQUINA AUTOMOTORES",
     logo: "/projects/la-esquina-logo.webp",
-    mockup: "/projects/la-esquina-desktop.webp",
+    mockup: "/projects/la-esquina-showcase.webp",
     description: "Una web para presentar sus vehículos, explorar el catálogo con filtros y consultar por cada unidad. Incluye fichas con fotos y características, servicios y contacto.",
     tags: ["Catálogo de vehículos", "Filtros", "WhatsApp"],
     kind: "Sitio web y catálogo",
@@ -88,17 +88,7 @@ function Projects() {
           </div>
           <div className="projects-showcase-panel" id="project-showcase-panel" role="tabpanel" aria-labelledby={`project-tab-${project.id}`} key={project.id}>
             <div className="projects-showcase-visual">
-              {project.id === "la-esquina" ? (
-                <div className="project-device-scene" role="img" aria-label={project.mockupAlt}>
-                  <div className="project-laptop">
-                    <div className="project-laptop-screen"><img src={project.mockup} alt="" width={1346} height={627} loading="lazy" decoding="async" /></div>
-                    <div className="project-laptop-base" />
-                  </div>
-                  <div className="project-phone">
-                    <img src="/projects/la-esquina-mobile.webp" alt="" width={249} height={545} loading="lazy" decoding="async" />
-                  </div>
-                </div>
-              ) : <img src={project.mockup} alt={project.mockupAlt} loading="lazy" decoding="async" />}
+              <img src={project.mockup} alt={project.mockupAlt} loading="lazy" decoding="async" />
             </div>
             <article className="projects-showcase-details">
               <div className="projects-showcase-brand">
