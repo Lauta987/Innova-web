@@ -49,6 +49,15 @@
 .projects-showcase-visual, .projects-showcase-details { min-width: 0; overflow: hidden; border: 1px solid #514750; border-radius: 20px; background: linear-gradient(145deg, #140d15, #0a0a10); }
 .projects-showcase-visual { display: grid; place-items: center; aspect-ratio: 1.65; }
 .projects-showcase-visual img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.project-device-scene { position: relative; width: 100%; height: 100%; background: radial-gradient(ellipse at 20% 20%, #a6002d66, transparent 65%), linear-gradient(140deg, #18080f, #09090e 65%, #520018); }
+.project-laptop { position: absolute; width: 79%; left: 3%; top: 20%; }
+.project-laptop-screen { padding: 1.5% 1.5% 2%; background: #090909; border: 2px solid #8c8c92; border-radius: 10px 10px 3px 3px; overflow: hidden; box-shadow: 0 12px 25px #0008; }
+.projects-showcase-visual .project-laptop-screen img { width: 100%; height: auto; object-fit: contain; border-radius: 3px; }
+.project-laptop-base { height: 9px; width: 108%; margin-left: -4%; background: linear-gradient(#ddd, #777 55%, #333); border-radius: 1px 1px 50% 50%; }
+.project-phone { position: absolute; width: 24%; right: 3%; bottom: 9%; padding: 1%; border: 2px solid #bbb; border-radius: 19px; background: #090909; box-shadow: 0 10px 22px #000a; overflow: hidden; }
+.projects-showcase-visual .project-phone img { width: 100%; height: auto; object-fit: contain; border-radius: 12px; }
+.projects-showcase-tab[aria-label="LA ESQUINA AUTOMOTORES"] img,
+.projects-showcase-brand img[alt="LA ESQUINA AUTOMOTORES"] { aspect-ratio: 5; object-fit: cover; }
 .projects-showcase-details { display: flex; flex-direction: column; padding: clamp(1.1rem, 2vw, 2rem); }
 .projects-showcase-brand { display: flex; align-items: center; min-height: 76px; }
 .projects-showcase-brand img { display: block; width: min(100%, 310px); max-height: 84px; object-fit: contain; object-position: left center; }

@@ -6,6 +6,17 @@ import "./Projects.css";
 
 const projects = [
   {
+    id: "la-esquina",
+    name: "LA ESQUINA AUTOMOTORES",
+    logo: "/projects/la-esquina-logo.webp",
+    mockup: "/projects/la-esquina-desktop.webp",
+    description: "Una web para presentar sus vehículos, explorar el catálogo con filtros y consultar por cada unidad. Incluye fichas con fotos y características, servicios y contacto.",
+    tags: ["Catálogo de vehículos", "Filtros", "WhatsApp"],
+    kind: "Sitio web y catálogo",
+    href: "https://laesquinaautomotores.com.ar/",
+    mockupAlt: "La Esquina Automotores: inicio en computadora y catálogo de vehículos en teléfono",
+  },
+  {
     id: "travel-keen",
     name: "TRAVEL KEEN",
     logo: "/projects/travel-keen-logo.webp",
@@ -52,7 +63,7 @@ function Projects() {
         <div className="projects-showcase-intro">
           <span className="eyebrow">NUESTROS PROYECTOS</span>
           <h2>PROYECTOS <span>DESTACADOS</span></h2>
-          <p>Conocé dos proyectos reales que desarrollamos para ayudar a cada negocio a mostrar lo que ofrece y generar consultas.</p>
+          <p>Conocé proyectos reales que desarrollamos para ayudar a cada negocio a mostrar lo que ofrece y generar consultas.</p>
         </div>
         <div className="projects-showcase-layout">
           <div className="projects-showcase-tabs" role="tablist" aria-label="Elegir proyecto" aria-orientation="vertical">
@@ -77,7 +88,17 @@ function Projects() {
           </div>
           <div className="projects-showcase-panel" id="project-showcase-panel" role="tabpanel" aria-labelledby={`project-tab-${project.id}`} key={project.id}>
             <div className="projects-showcase-visual">
-              <img src={project.mockup} alt={project.mockupAlt} loading="lazy" decoding="async" />
+              {project.id === "la-esquina" ? (
+                <div className="project-device-scene" role="img" aria-label={project.mockupAlt}>
+                  <div className="project-laptop">
+                    <div className="project-laptop-screen"><img src={project.mockup} alt="" width={1346} height={627} loading="lazy" decoding="async" /></div>
+                    <div className="project-laptop-base" />
+                  </div>
+                  <div className="project-phone">
+                    <img src="/projects/la-esquina-mobile.webp" alt="" width={249} height={545} loading="lazy" decoding="async" />
+                  </div>
+                </div>
+              ) : <img src={project.mockup} alt={project.mockupAlt} loading="lazy" decoding="async" />}
             </div>
             <article className="projects-showcase-details">
               <div className="projects-showcase-brand">
